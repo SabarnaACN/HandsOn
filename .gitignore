@@ -1,0 +1,8 @@
+﻿.venv/
+.venv-optional/
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+.ipynb_checkpoints/
+__pycache__/
